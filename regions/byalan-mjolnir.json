@@ -1,0 +1,20 @@
+{
+  "id": "byalan-mjolnir",
+  "name": "Byalan & Mt. Mjolnir",
+  "destinations": [
+    "byalan-grotto",
+    "byalan-dungeon",
+    "byalan-abyss",
+    "mjolnir-shaft",
+    "mjolnir-dead-pit",
+    "mjolnir-foundry"
+  ],
+  "sources": [
+    "iz_dun01",
+    "iz_dun02",
+    "iz_dun04",
+    "mjo_dun01",
+    "mjo_dun02",
+    "mjo_dun03"
+  ]
+}

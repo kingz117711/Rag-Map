@@ -1,0 +1,20 @@
+{
+  "id": "payon-alberta",
+  "name": "Payon",
+  "destinations": [
+    "forest",
+    "forest-bamboo",
+    "forest-ridge",
+    "payon",
+    "payon-shrine",
+    "payon-sanctum"
+  ],
+  "sources": [
+    "pay_dun00",
+    "pay_dun02",
+    "pay_dun04",
+    "pay_fild01",
+    "pay_fild08",
+    "pay_fild10"
+  ]
+}

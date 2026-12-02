@@ -1,0 +1,238 @@
+[
+  {
+    "id": "prontera",
+    "name": "Prontera & Izlude",
+    "destinations": [
+      "meadow",
+      "meadow-west",
+      "meadow-east",
+      "prontera-culvert",
+      "prontera-culvert-2f",
+      "prontera-culvert-4f",
+      "labyrinth-outer",
+      "labyrinth-2f",
+      "arena"
+    ],
+    "sources": [
+      "prt_fild07",
+      "prt_fild08",
+      "prt_maze01",
+      "prt_maze02",
+      "prt_maze03",
+      "prt_sewb1",
+      "prt_sewb2",
+      "prt_sewb4"
+    ]
+  },
+  {
+    "id": "byalan-mjolnir",
+    "name": "Byalan & Mt. Mjolnir",
+    "destinations": [
+      "byalan-grotto",
+      "byalan-dungeon",
+      "byalan-abyss",
+      "mjolnir-shaft",
+      "mjolnir-dead-pit",
+      "mjolnir-foundry"
+    ],
+    "sources": [
+      "iz_dun01",
+      "iz_dun02",
+      "iz_dun04",
+      "mjo_dun01",
+      "mjo_dun02",
+      "mjo_dun03"
+    ]
+  },
+  {
+    "id": "payon-alberta",
+    "name": "Payon",
+    "destinations": [
+      "forest",
+      "forest-bamboo",
+      "forest-ridge",
+      "payon",
+      "payon-shrine",
+      "payon-sanctum"
+    ],
+    "sources": [
+      "pay_dun00",
+      "pay_dun02",
+      "pay_dun04",
+      "pay_fild01",
+      "pay_fild08",
+      "pay_fild10"
+    ]
+  },
+  {
+    "id": "alberta-islands",
+    "name": "Alberta & Islands",
+    "destinations": [
+      "sunken-quay",
+      "sunken-ship",
+      "sunken-captain",
+      "turtle-shore",
+      "turtle-island",
+      "turtle-palace"
+    ],
+    "sources": [
+      "alb2trea",
+      "treasure01",
+      "treasure02",
+      "tur_dun01",
+      "tur_dun02",
+      "tur_dun03"
+    ]
+  },
+  {
+    "id": "morroc",
+    "name": "Morroc & Sograt",
+    "destinations": [
+      "morroc",
+      "morroc-mesa",
+      "morroc-oasis",
+      "lair-badlands",
+      "lair-dunes",
+      "lair"
+    ],
+    "sources": [
+      "moc_fild01",
+      "moc_fild07",
+      "moc_fild11",
+      "moc_fild16",
+      "moc_fild17",
+      "moc_fild18"
+    ]
+  },
+  {
+    "id": "ant-hell-pyramid",
+    "name": "Ant Hell & Pyramids",
+    "destinations": [
+      "ant-hell",
+      "ant-hell-2f",
+      "ant-hell-hive",
+      "pyramid-1f",
+      "pyramid-dungeon",
+      "pyramid-crypt",
+      "sphinx-hall",
+      "sphinx",
+      "sphinx-sanctum"
+    ],
+    "sources": [
+      "anthell01",
+      "anthell02",
+      "in_sphinx2",
+      "in_sphinx4",
+      "in_sphinx5",
+      "moc_pryd01",
+      "moc_pryd03",
+      "moc_pryd04"
+    ]
+  },
+  {
+    "id": "geffen-aldebaran",
+    "name": "Geffen & Orc Valley",
+    "destinations": [
+      "geffen-cellar",
+      "geffen-dungeon",
+      "geffen-nightmare",
+      "orc-outpost",
+      "orc-village",
+      "orc-stronghold",
+      "orc-crypt",
+      "orc-dungeon",
+      "orc-altar"
+    ],
+    "sources": [
+      "gef_dun00",
+      "gef_dun01",
+      "gef_dun02",
+      "gef_fild03",
+      "gef_fild10",
+      "gef_fild14",
+      "orcsdun01",
+      "orcsdun02"
+    ]
+  },
+  {
+    "id": "aldebaran-glast",
+    "name": "Al De Baran & Glast Heim",
+    "destinations": [
+      "clock-belfry",
+      "clock-tower",
+      "clock-basement",
+      "glast-prison",
+      "glast-churchyard",
+      "glast-heim"
+    ],
+    "sources": [
+      "alde_dun04",
+      "c_tower1",
+      "c_tower3",
+      "gl_chyard",
+      "gl_knt02",
+      "gl_prison"
+    ]
+  },
+  {
+    "id": "juno-hugel",
+    "name": "Juno & Hugel",
+    "destinations": [
+      "juno-gorge",
+      "juno-field",
+      "hugel-woods",
+      "magma-dungeon",
+      "magma-2f",
+      "thor-volcano",
+      "abyss-shore",
+      "abyss-lake",
+      "abyss-sanctum",
+      "thanatos-gallery",
+      "thanatos-choir",
+      "thanatos-tower"
+    ],
+    "sources": [
+      "abyss_02",
+      "abyss_03",
+      "hu_fild04",
+      "hu_fild05",
+      "mag_dun01",
+      "mag_dun02",
+      "tha_t04",
+      "tha_t08",
+      "tha_t12",
+      "thor_v03",
+      "yuno_fild03",
+      "yuno_fild06"
+    ]
+  },
+  {
+    "id": "rachel-lighthalzen",
+    "name": "Rachel & Lighthalzen",
+    "destinations": [
+      "audhumbla-tundra",
+      "ice-dungeon",
+      "ice-sanctum",
+      "rachel-nave",
+      "rachel-sanctuary",
+      "rachel-inner",
+      "biolabs-1f",
+      "biolabs-2f",
+      "biolabs-arcane",
+      "biolabs-vanguard",
+      "biolabs-crucible",
+      "biolabs-3f"
+    ],
+    "sources": [
+      "ice_dun02",
+      "ice_dun03",
+      "lhz_dun01",
+      "lhz_dun02",
+      "lhz_dun03",
+      "ra_fild01",
+      "ra_san01",
+      "ra_san03",
+      "ra_san05"
+    ]
+  }
+]

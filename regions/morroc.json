@@ -1,0 +1,20 @@
+{
+  "id": "morroc",
+  "name": "Morroc & Sograt",
+  "destinations": [
+    "morroc",
+    "morroc-mesa",
+    "morroc-oasis",
+    "lair-badlands",
+    "lair-dunes",
+    "lair"
+  ],
+  "sources": [
+    "moc_fild01",
+    "moc_fild07",
+    "moc_fild11",
+    "moc_fild16",
+    "moc_fild17",
+    "moc_fild18"
+  ]
+}

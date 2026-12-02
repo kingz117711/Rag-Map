@@ -1,0 +1,6 @@
+source-assets/
+packages/
+__pycache__/
+*.pyc
+.venv/
+*.log

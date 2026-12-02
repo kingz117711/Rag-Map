@@ -1,0 +1,82 @@
+﻿region,id,name,declaredMapCode,source,match,min,max,type
+prontera,meadow,South Prontera,prt_fild08,prt_fild08,exact-id-pending-visual-review,1,4,Field
+prontera,meadow-west,West Prontera Cloverfield,prt_fild07,prt_fild07,exact-id-pending-visual-review,2,5,Field
+prontera,meadow-east,Izlude Canal Causeway,prt_fild08e,prt_fild08,authored-shared-variant,3,6,Field
+prontera,prontera-culvert,Prontera Culvert,prt_sewb1,prt_sewb1,exact-id-pending-visual-review,5,10,Dungeon
+prontera,prontera-culvert-2f,Culvert Floodgate 2F,prt_sewb2,prt_sewb2,exact-id-pending-visual-review,8,13,Dungeon
+prontera,prontera-culvert-4f,Culvert Deep Drain 4F,prt_sewb4,prt_sewb4,exact-id-pending-visual-review,10,15,Dungeon
+prontera,labyrinth-outer,Labyrinth Outer Hedge,prt_maze01,prt_maze01,exact-id-pending-visual-review,12,18,Dungeon
+prontera,labyrinth-2f,Labyrinth Waystone Crossing,prt_maze02,prt_maze02,exact-id-pending-visual-review,16,22,Dungeon
+prontera,arena,Labyrinth Forest,prt_maze03,prt_maze03,exact-id-pending-visual-review,18,25,Boss
+byalan-mjolnir,byalan-grotto,Byalan Tidal Cavern,iz_dun01,iz_dun01,exact-id-pending-visual-review,20,26,Dungeon
+byalan-mjolnir,byalan-dungeon,Byalan Dungeon,iz_dun02,iz_dun02,exact-id-pending-visual-review,23,31,Dungeon
+byalan-mjolnir,byalan-abyss,Byalan Undersea Temple,iz_dun04,iz_dun04,exact-id-pending-visual-review,27,35,Dungeon
+byalan-mjolnir,mjolnir-shaft,Mjolnir Timber Adit,mjo_dun01,mjo_dun01,exact-id-pending-visual-review,29,35,Dungeon
+byalan-mjolnir,mjolnir-dead-pit,Mjolnir Dead Pit,mjo_dun02,mjo_dun02,exact-id-pending-visual-review,32,39,Dungeon
+byalan-mjolnir,mjolnir-foundry,Mjolnir Deep Smelter,mjo_dun03,mjo_dun03,exact-id-pending-visual-review,36,43,Dungeon
+payon-alberta,forest,Payon Forest,pay_fild01,pay_fild01,exact-id-pending-visual-review,4,8,Field
+payon-alberta,forest-bamboo,Payon Bamboo Grove,pay_fild08,pay_fild08,exact-id-pending-visual-review,6,11,Field
+payon-alberta,forest-ridge,Payon Tiger Foothills,pay_fild10,pay_fild10,exact-id-pending-visual-review,9,14,Field
+payon-alberta,payon,Payon Cave,pay_dun00,pay_dun00,exact-id-pending-visual-review,12,17,Dungeon
+payon-alberta,payon-shrine,Payon Haunted Village 3F,pay_dun02,pay_dun02,exact-id-pending-visual-review,15,21,Dungeon
+payon-alberta,payon-sanctum,Payon Fox Sanctum 5F,pay_dun04,pay_dun04,exact-id-pending-visual-review,19,25,Dungeon
+alberta-islands,sunken-quay,Shipwreck Atoll,alb2trea,alb2trea,exact-id-pending-visual-review,17,22,Field
+alberta-islands,sunken-ship,Sunken Ship Cargo Hold,treasure01,treasure01,exact-id-pending-visual-review,20,26,Dungeon
+alberta-islands,sunken-captain,Corsair Captain’s Quarters,treasure02,treasure02,exact-id-pending-visual-review,23,29,Dungeon
+alberta-islands,turtle-shore,Turtle Island Landing,tur_dun01,tur_dun01,exact-id-pending-visual-review,34,40,Field
+alberta-islands,turtle-island,Turtle Shell Cavern,tur_dun02,tur_dun02,exact-id-pending-visual-review,37,44,Dungeon
+alberta-islands,turtle-palace,Good Turtles Fortress,tur_dun03,tur_dun03,exact-id-pending-visual-review,41,47,Dungeon
+morroc,morroc,Sograt Desert,moc_fild07,moc_fild07,exact-id-pending-visual-review,8,14,Field
+morroc,morroc-mesa,Sograt Cactus Mesa,moc_fild01,moc_fild01,exact-id-pending-visual-review,10,16,Field
+morroc,morroc-oasis,Morroc Palm Oasis,moc_fild11,moc_fild11,exact-id-pending-visual-review,13,18,Field
+morroc,lair-badlands,Sograt Windscour Wastes,moc_fild16,moc_fild16,exact-id-pending-visual-review,17,23,Field
+morroc,lair-dunes,Morroc Mirage Sinkhole,moc_fild18,moc_fild18,exact-id-pending-visual-review,20,27,Field
+morroc,lair,Sograt Desert · Phreeoni,moc_fild17,moc_fild17,exact-id-pending-visual-review,22,30,Boss
+ant-hell-pyramid,ant-hell,Ant Hell Upper Burrow,anthell01,anthell01,exact-id-pending-visual-review,28,35,Dungeon
+ant-hell-pyramid,ant-hell-2f,Ant Hell Soldier Tunnels,anthell02,anthell02,exact-id-pending-visual-review,32,39,Dungeon
+ant-hell-pyramid,ant-hell-hive,Ant Hell Royal Hive,anthell02b,anthell02,authored-shared-variant,35,42,Dungeon
+ant-hell-pyramid,pyramid-1f,Pyramid Outer Maze 1F,moc_pryd01,moc_pryd01,exact-id-pending-visual-review,39,45,Dungeon
+ant-hell-pyramid,pyramid-dungeon,Pyramid Sarcophagus 3F,moc_pryd03,moc_pryd03,exact-id-pending-visual-review,42,49,Dungeon
+ant-hell-pyramid,pyramid-crypt,Pyramid Royal Crypt 4F,moc_pryd04,moc_pryd04,exact-id-pending-visual-review,45,52,Dungeon
+ant-hell-pyramid,sphinx-hall,Sphinx Hypostyle 2F,in_sphinx2,in_sphinx2,exact-id-pending-visual-review,49,55,Dungeon
+ant-hell-pyramid,sphinx,Sphinx Temple 4F,in_sphinx4,in_sphinx4,exact-id-pending-visual-review,53,60,Dungeon
+ant-hell-pyramid,sphinx-sanctum,Sphinx Inner Sanctum 5F,in_sphinx5,in_sphinx5,exact-id-pending-visual-review,56,63,Dungeon
+geffen-aldebaran,geffen-cellar,Geffen Tower Cellar 1F,gef_dun00,gef_dun00,exact-id-pending-visual-review,42,48,Dungeon
+geffen-aldebaran,geffen-dungeon,Geffen Necropolis 2F,gef_dun01,gef_dun01,exact-id-pending-visual-review,46,53,Dungeon
+geffen-aldebaran,geffen-nightmare,Geffenia Rift 3F,gef_dun02,gef_dun02,exact-id-pending-visual-review,50,56,Dungeon
+geffen-aldebaran,orc-outpost,East Orc Palisade,gef_fild03,gef_fild03,exact-id-pending-visual-review,54,60,Field
+geffen-aldebaran,orc-village,Orc Village Kraal,gef_fild10,gef_fild10,exact-id-pending-visual-review,57,64,Field
+geffen-aldebaran,orc-stronghold,West Orc Stronghold,gef_fild14,gef_fild14,exact-id-pending-visual-review,60,67,Field
+geffen-aldebaran,orc-crypt,Orc Bone Tunnel 1F,orcsdun01,orcsdun01,exact-id-pending-visual-review,64,70,Dungeon
+geffen-aldebaran,orc-dungeon,Orc Brazier Cavern 2F,orcsdun02,orcsdun02,exact-id-pending-visual-review,67,74,Dungeon
+geffen-aldebaran,orc-altar,Orc Warlord’s Forge,orcsdun02b,orcsdun02,authored-shared-variant,70,76,Dungeon
+aldebaran-glast,clock-belfry,Clock Tower 1F Foyer,c_tower1,c_tower1,exact-id-pending-visual-review,73,79,Dungeon
+aldebaran-glast,clock-tower,Clock Tower 3F Gearworks,c_tower3,c_tower3,exact-id-pending-visual-review,76,83,Dungeon
+aldebaran-glast,clock-basement,Clock Tower Basement 4F,alde_dun04,alde_dun04,exact-id-pending-visual-review,80,86,Dungeon
+aldebaran-glast,glast-prison,Glast Heim Underprison,gl_prison,gl_prison,exact-id-pending-visual-review,84,91,Dungeon
+aldebaran-glast,glast-churchyard,Glast Heim Churchyard,gl_chyard,gl_chyard,exact-id-pending-visual-review,88,95,Dungeon
+aldebaran-glast,glast-heim,Glast Heim Chivalry 2F,gl_knt02,gl_knt02,exact-id-pending-visual-review,91,98,Dungeon
+juno-hugel,juno-gorge,El Mes Sky Gorge,yuno_fild03,yuno_fild03,exact-id-pending-visual-review,88,94,Field
+juno-hugel,juno-field,Kiel Highland Plateau,yuno_fild06,yuno_fild06,exact-id-pending-visual-review,91,98,Field
+juno-hugel,hugel-woods,Odin Shrine Approach,hu_fild04,hu_fild04,exact-id-pending-visual-review,95,102,Field
+juno-hugel,magma-dungeon,Nogg Road 1F,mag_dun01,mag_dun01,exact-id-pending-visual-review,99,106,Dungeon
+juno-hugel,magma-2f,Nogg Caldera 2F,mag_dun02,mag_dun02,exact-id-pending-visual-review,104,111,Dungeon
+juno-hugel,thor-volcano,Thor Volcano Core 3F,thor_v03,thor_v03,exact-id-pending-visual-review,108,115,Dungeon
+juno-hugel,abyss-shore,Abyss Dragon Isle,hu_fild05,hu_fild05,exact-id-pending-visual-review,112,119,Field
+juno-hugel,abyss-lake,Abyss Cavern 2F,abyss_02,abyss_02,exact-id-pending-visual-review,116,124,Dungeon
+juno-hugel,abyss-sanctum,Abyss Dragon Hoard 3F,abyss_03,abyss_03,exact-id-pending-visual-review,120,128,Dungeon
+juno-hugel,thanatos-gallery,Thanatos Lower Gallery,tha_t04,tha_t04,exact-id-pending-visual-review,122,130,Dungeon
+juno-hugel,thanatos-choir,Thanatos Angelic Spire,tha_t08,tha_t08,exact-id-pending-visual-review,126,135,Dungeon
+juno-hugel,thanatos-tower,Thanatos Summit,tha_t12,tha_t12,exact-id-pending-visual-review,129,139,Boss
+rachel-lighthalzen,audhumbla-tundra,Audhumbla Glacial Steppe,ra_fild01,ra_fild01,exact-id-pending-visual-review,99,106,Field
+rachel-lighthalzen,ice-dungeon,Rachel Ice Cave 2F,ice_dun02,ice_dun02,exact-id-pending-visual-review,103,111,Dungeon
+rachel-lighthalzen,ice-sanctum,Ice Titan’s Pillar 3F,ice_dun03,ice_dun03,exact-id-pending-visual-review,107,114,Dungeon
+rachel-lighthalzen,rachel-nave,Freya’s Outer Nave,ra_san01,ra_san01,exact-id-pending-visual-review,108,116,Dungeon
+rachel-lighthalzen,rachel-sanctuary,Rachel Sanctuary Cloister,ra_san03,ra_san03,exact-id-pending-visual-review,113,122,Dungeon
+rachel-lighthalzen,rachel-inner,Sanctuary Inner Chancel,ra_san05,ra_san05,exact-id-pending-visual-review,118,126,Dungeon
+rachel-lighthalzen,biolabs-1f,Somatology Intake 1F,lhz_dun01,lhz_dun01,exact-id-pending-visual-review,122,131,Dungeon
+rachel-lighthalzen,biolabs-2f,Biolabs Specimen Wing 2F,lhz_dun02,lhz_dun02,exact-id-pending-visual-review,127,137,Dungeon
+rachel-lighthalzen,biolabs-arcane,Biolabs Arcane Sector 2F,lhz_dun02e,lhz_dun02,authored-shared-variant,132,142,Dungeon
+rachel-lighthalzen,biolabs-vanguard,Biolabs 3F · Vanguard Hall,lhz_dun03n,lhz_dun03,authored-shared-variant,136,144,Dungeon
+rachel-lighthalzen,biolabs-crucible,Biolabs 3F · Crucible Ring,lhz_dun03s,lhz_dun03,authored-shared-variant,140,148,Dungeon
+rachel-lighthalzen,biolabs-3f,Biolabs 3F,lhz_dun03,lhz_dun03,exact-id-pending-visual-review,142,150,Boss

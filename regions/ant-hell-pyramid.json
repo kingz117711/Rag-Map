@@ -1,0 +1,25 @@
+{
+  "id": "ant-hell-pyramid",
+  "name": "Ant Hell & Pyramids",
+  "destinations": [
+    "ant-hell",
+    "ant-hell-2f",
+    "ant-hell-hive",
+    "pyramid-1f",
+    "pyramid-dungeon",
+    "pyramid-crypt",
+    "sphinx-hall",
+    "sphinx",
+    "sphinx-sanctum"
+  ],
+  "sources": [
+    "anthell01",
+    "anthell02",
+    "in_sphinx2",
+    "in_sphinx4",
+    "in_sphinx5",
+    "moc_pryd01",
+    "moc_pryd03",
+    "moc_pryd04"
+  ]
+}

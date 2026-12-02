@@ -1,0 +1,20 @@
+{
+  "id": "aldebaran-glast",
+  "name": "Al De Baran & Glast Heim",
+  "destinations": [
+    "clock-belfry",
+    "clock-tower",
+    "clock-basement",
+    "glast-prison",
+    "glast-churchyard",
+    "glast-heim"
+  ],
+  "sources": [
+    "alde_dun04",
+    "c_tower1",
+    "c_tower3",
+    "gl_chyard",
+    "gl_knt02",
+    "gl_prison"
+  ]
+}

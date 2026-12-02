@@ -1,0 +1,25 @@
+{
+  "id": "geffen-aldebaran",
+  "name": "Geffen & Orc Valley",
+  "destinations": [
+    "geffen-cellar",
+    "geffen-dungeon",
+    "geffen-nightmare",
+    "orc-outpost",
+    "orc-village",
+    "orc-stronghold",
+    "orc-crypt",
+    "orc-dungeon",
+    "orc-altar"
+  ],
+  "sources": [
+    "gef_dun00",
+    "gef_dun01",
+    "gef_dun02",
+    "gef_fild03",
+    "gef_fild10",
+    "gef_fild14",
+    "orcsdun01",
+    "orcsdun02"
+  ]
+}

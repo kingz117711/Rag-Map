@@ -1,0 +1,20 @@
+{
+  "id": "alberta-islands",
+  "name": "Alberta & Islands",
+  "destinations": [
+    "sunken-quay",
+    "sunken-ship",
+    "sunken-captain",
+    "turtle-shore",
+    "turtle-island",
+    "turtle-palace"
+  ],
+  "sources": [
+    "alb2trea",
+    "treasure01",
+    "treasure02",
+    "tur_dun01",
+    "tur_dun02",
+    "tur_dun03"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "juno-hugel",
+  "name": "Juno & Hugel",
+  "destinations": [
+    "juno-gorge",
+    "juno-field",
+    "hugel-woods",
+    "magma-dungeon",
+    "magma-2f",
+    "thor-volcano",
+    "abyss-shore",
+    "abyss-lake",
+    "abyss-sanctum",
+    "thanatos-gallery",
+    "thanatos-choir",
+    "thanatos-tower"
+  ],
+  "sources": [
+    "abyss_02",
+    "abyss_03",
+    "hu_fild04",
+    "hu_fild05",
+    "mag_dun01",
+    "mag_dun02",
+    "tha_t04",
+    "tha_t08",
+    "tha_t12",
+    "thor_v03",
+    "yuno_fild03",
+    "yuno_fild06"
+  ]
+}

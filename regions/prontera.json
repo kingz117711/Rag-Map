@@ -1,0 +1,25 @@
+{
+  "id": "prontera",
+  "name": "Prontera & Izlude",
+  "destinations": [
+    "meadow",
+    "meadow-west",
+    "meadow-east",
+    "prontera-culvert",
+    "prontera-culvert-2f",
+    "prontera-culvert-4f",
+    "labyrinth-outer",
+    "labyrinth-2f",
+    "arena"
+  ],
+  "sources": [
+    "prt_fild07",
+    "prt_fild08",
+    "prt_maze01",
+    "prt_maze02",
+    "prt_maze03",
+    "prt_sewb1",
+    "prt_sewb2",
+    "prt_sewb4"
+  ]
+}

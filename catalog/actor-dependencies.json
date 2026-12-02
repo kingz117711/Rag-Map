@@ -1,0 +1,1074 @@
+{
+  "abysmalKnight": {
+    "sprite": "1219",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1219.webp",
+    "sha256": "dd4b85448d7e99c8f1bc6fdb2fdeada5bb0cddc7572b992c0d68edb7123b4978",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1219",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "acidus": {
+    "sprite": "1713",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1713.webp",
+    "sha256": "3f36301f78c8b6d9814b4c1686d51b8c22f5a0cb6346dbdd2e3976d71b353492",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1713",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "ambernite": {
+    "sprite": "1094",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1094.webp",
+    "sha256": "45efe54379a6cfa64e294f6d2a30058524f5d5bfece56ec2578d28050919686b",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1094",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "anacondaq": {
+    "sprite": "1030",
+    "gameRepositoryPath": "public/assets/mobs/1030.webp",
+    "sha256": "7ea24cbc86ae90bdc4a5a4082007379ec905c3a60f0b1d65ad094b7682439cf4",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1030",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "andre": {
+    "sprite": "1095",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1095.webp",
+    "sha256": "d77c734c6bf7bd2a8c3f9fe65ccccf7e2839a1b28d2ddb8a6496a5078eaa0ea6",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1095",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "antlerScaraba": {
+    "sprite": "antler_scaraba",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/antler_scaraba.webp",
+    "sha256": "f8b53dc8eedfeffde0e89317f41b37a347ab617287be6de7294ae8e54cc1b1f5",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "antler_scaraba",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "anubis": {
+    "sprite": "1098",
+    "gameRepositoryPath": "public/assets/mobs/1098.webp",
+    "sha256": "feaeb2662d6d90ef4342b12b79dac01455ce9be7360fb1f537abbf96553dbd57",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1098",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "aquaElemental": {
+    "sprite": "aqua_elemental",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/aqua_elemental.webp",
+    "sha256": "d770796a8daf2ce614d091dca49608d5a344cb072bae389d75043964b6f07e9b",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "aqua_elemental",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "arclouse": {
+    "sprite": "arclouse",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/arclouse.webp",
+    "sha256": "e0decde242b7f09422f90100f45e312f0aafe59f5ddb603c201a191ba167a0bc",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "arclouse",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "banaspaty": {
+    "sprite": "banaspaty",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/banaspaty.webp",
+    "sha256": "cff9d9a6e0ac90381738c39439f621993474580fd1ac8ee8e9c4905c6340affb",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "banaspaty",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "baphomet": {
+    "sprite": "1039",
+    "gameRepositoryPath": "public/assets/mobs/1039.webp",
+    "sha256": "41d085ceebf004a6ecb3acd06bad27b84add1c16ac7aa22d419c6443822d41f4",
+    "metadataCatalog": "public/assets/index.json",
+    "metadataKey": "1039",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "baphometJr": {
+    "sprite": "1101",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1101.webp",
+    "sha256": "333763a90c1ce8de89e4722367a4ed357c2b8e1acda6bfc6a67c61f3b34dea36",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1101",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "baronessRetribution": {
+    "sprite": "1702",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1702.webp",
+    "sha256": "1d8324e5eb6c282a1b340b0769ae8d5a5c7dbd1a0c50b31df9b227893b1fb361",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1702",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "bigfoot": {
+    "sprite": "1060",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1060.webp",
+    "sha256": "0e78c060f83ff2a34101d517de699f7ee9b4f21644ed4634debbc524051ac4d0",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1060",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "bloodyKnight": {
+    "sprite": "1268",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1268.webp",
+    "sha256": "2c0de90c59581a78563feb36e8547f7c237ccf4e1de1d91201e7392a52935113",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1268",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "cecil": {
+    "sprite": "1638",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1638.webp",
+    "sha256": "90438f9ba2075e41753f0deabaea04be8363c45cb4e8f43d3612369ce6eea453",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1638",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "cendrawasih": {
+    "sprite": "cendrawasih",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/cendrawasih.webp",
+    "sha256": "a6e755e19405ed119db9c2b91823d0c26f8bfed4b7520a1908113c933bbaa9e6",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "cendrawasih",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "chocho": {
+    "sprite": "1011",
+    "gameRepositoryPath": "public/assets/mobs/1011.webp",
+    "sha256": "23a01c3dbe527d459c6add58e428e7092028306b29b0bbc04c1e828e0efc72ad",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1011",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "chungE": {
+    "sprite": "chunge",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/chunge.webp",
+    "sha256": "fa545b0c467a29aef48901c5daef12e61883c41c6f4aa5af2669bcbc47f21975",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "chunge",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "clock": {
+    "sprite": "1269",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1269.webp",
+    "sha256": "9192b4cb7c82ddfbd9964b7883f751c83fd4befc1abf117a77be67b5377bcadf",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1269",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "crab": {
+    "sprite": "1073",
+    "gameRepositoryPath": "public/assets/mobs/1073.webp",
+    "sha256": "e23fc5c96998903325bd0b60c361f7470574f928b8635a9468297a51c1d6ca29",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1073",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "cramp": {
+    "sprite": "cramp",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/cramp.webp",
+    "sha256": "e4ee737fe5ccb0f30b6857f4a919b5f3bb78ef258fb30373da2e2cd47f643113",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "cramp",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "creamy": {
+    "sprite": "creamy",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/creamy.webp",
+    "sha256": "7d152f997cffc531fd53959704f509cd6c6526acdcfab058063a4ba5181947c1",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "creamy",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "dameSentinel": {
+    "sprite": "1700",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1700.webp",
+    "sha256": "ef20d712499f0ae1cc1b47207d16f4039e4f7fd016ed479c17b37b14e23152c3",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1700",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "deleter": {
+    "sprite": "deleter",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/deleter.webp",
+    "sha256": "a2ecee7ac2c25cfe95c96304ac5d1428b672a7d621dfd9c55ed15a4dd01ac391",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "deleter",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "desertWolf": {
+    "sprite": "1106",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1106.webp",
+    "sha256": "975f02bef8ef4efcf8822fd4612f79b6ca68bf18d06c33574ce28e664150606d",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1106",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "desperoThanatos": {
+    "sprite": "1705",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1705.webp",
+    "sha256": "4f3ce4a7b1d81ead5bab772ad2b470f286487aba5045dea0ae51119aeaf15cf9",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1705",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "deviaceAbyss": {
+    "sprite": "deviace",
+    "gameRepositoryPath": "public/assets/mobs/1108.png",
+    "sha256": "6919befee3c38c66808b6910266d88951321521e890aba93fbe1611717b69b04",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "deviace",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "deviruchi": {
+    "sprite": "1109",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1109.webp",
+    "sha256": "c4aa6b54007c5b861ef1441ccc16da5425c5ec70eeb3e40c081521a7a3fb7bbf",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1109",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "dokebi": {
+    "sprite": "dokebi",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/dokebi.webp",
+    "sha256": "b71c8687a02d9f2e89a040f14c9a1989bda8b96f2c4ca283b3ad58d592220091",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "dokebi",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "dolorThanatos": {
+    "sprite": "1707",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1707.webp",
+    "sha256": "c73d463ebaa32cc7260bf92da1f5ac905f76ba2caa85718cb17dd79c51720c21",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1707",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "draugr": {
+    "sprite": "draugr",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/draugr.webp",
+    "sha256": "ee96ddb86458cb2633066e1bdc1f3c0eb46c46d98394e4d52d0c86a5d3364708",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "draugr",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "drops": {
+    "sprite": "1113",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1113.webp",
+    "sha256": "3a9c5ce2014c0f4fb106bd4f6dbfdaa2b1576376003b810e5583423b02b77d11",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1113",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "egni": {
+    "sprite": "1652",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1652.webp",
+    "sha256": "313629e29661e7fab60e336acdb47d4242b3492a58b278dacfef5d2271680e89",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1652",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "elderWillow": {
+    "sprite": "1033",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1033.webp",
+    "sha256": "6cd61dd6d1453f9a1d42c835b7532ba9568352a3cb221a3bffb1eb0a2ce140e0",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1033",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "eremes": {
+    "sprite": "1635",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1635.webp",
+    "sha256": "19d9abc8f9604f3320a54d69f3136de4279c4aefc298e27ab6d17fa9de4e0761",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1635",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "eremesMvp": {
+    "sprite": "1635",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1635.webp",
+    "sha256": "19d9abc8f9604f3320a54d69f3136de4279c4aefc298e27ab6d17fa9de4e0761",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1635",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "evilDruid": {
+    "sprite": "1117",
+    "gameRepositoryPath": "public/assets/mobs/1117.webp",
+    "sha256": "65b3f0affe1bd7c0471322678ca016bfa3a2b511d3f9592fd4fe4e661d1f525a",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1117",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "fabre": {
+    "sprite": "1007",
+    "gameRepositoryPath": "public/assets/mobs/1007.webp",
+    "sha256": "59cb7322c7383f829cae30bdc53bce88d5ac69b8f67dff0546ec846a5ea305ca",
+    "metadataCatalog": "public/assets/index.json",
+    "metadataKey": "1007",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "familiar": {
+    "sprite": "1005",
+    "gameRepositoryPath": "public/assets/mobs/1005.webp",
+    "sha256": "96db3339991e2f183d4dd19855425b3a79710381ad958fbadbcd46be41c20303",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1005",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "ferus": {
+    "sprite": "ferus",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/ferus.webp",
+    "sha256": "6d840d0f0d185f67b7d46327a2e5186917f2f35459376e6dcbfd7a5a52795fef",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "ferus",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "fireImp": {
+    "sprite": "1837",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1837.webp",
+    "sha256": "b5a625b8fbd8896967d876b2c1a3d401cb3596e55b04a659c09e7e45bba9682e",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1837",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "galapago": {
+    "sprite": "galapago",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/galapago.webp",
+    "sha256": "53bf9b922d067cc376e8de54f6d4dc2ff4ef71515e7d3f9f1c53400f89d0dd52",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "galapago",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "ghoul": {
+    "sprite": "1036",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1036.webp",
+    "sha256": "4f37b29be45403cde64e0db4a0cb51b2e88dcdaebf523c81e7663cb4d53239cb",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1036",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "grandPeco": {
+    "sprite": "grand_peco",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/grand_peco.webp",
+    "sha256": "e2b3af74ab3dbec4cffacdf75280fc5acbc6edc932bdb4c214f4a2d566a56a54",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "grand_peco",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "harpy": {
+    "sprite": "1376",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1376.webp",
+    "sha256": "a33b75431c555fd55cf6fc7acc96b2625bd4b62f7935910c8213fc45d1ca5bd7",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1376",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "hatiiBabe": {
+    "sprite": "hatii_babe",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/hatii_babe.webp",
+    "sha256": "8338482ff49c3a16374c0a05cc9a91ef9b66ac74bda10691242ac578bb69c626",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "hatii_babe",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "hode": {
+    "sprite": "hode",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/hode.webp",
+    "sha256": "0029d767cfb8c1398ff28da5a377db403cb8b7b15214012849ee180c78cdd3ba",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "hode",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "horn": {
+    "sprite": "1128",
+    "gameRepositoryPath": "public/assets/mobs/1128.webp",
+    "sha256": "24884954090521cb4b496c4a6b45e85f43ce6fc785d567da8b6f3d46831a4290",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1128",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "hornScaraba": {
+    "sprite": "horn_scaraba",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/horn_scaraba.webp",
+    "sha256": "e3681ad8d89ccb9989c8884eea0adba90da0cb06314156817843517d1062ff05",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "horn_scaraba",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "howard": {
+    "sprite": "1636",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1636.webp",
+    "sha256": "8e244e901e8686c2b15e6b251de917cbfa8aeb9b4cb2e38375177f575d4d2e0c",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1636",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "iceTitan": {
+    "sprite": "icetitan",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/icetitan.webp",
+    "sha256": "3c36dd51ba4ca8989ca4c252f726b9ed297f1a1ba241a2a966fa15b87c9efa28",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "icetitan",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "isis": {
+    "sprite": "1029",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1029.webp",
+    "sha256": "c118f30467450ee37ed15ebbbabdcd1841fc5062b3fc885cf24e7f897b336c91",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1029",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "kapha": {
+    "sprite": "1406",
+    "gameRepositoryPath": "public/assets/mobs/1406.webp",
+    "sha256": "5cce4c371606dbfbeff38134675827c22533ee805e4accae4ad05da08c2f0d78",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1406",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "kasa": {
+    "sprite": "1833",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1833.webp",
+    "sha256": "88b564663d32c477fab396921754b7221d3bb36264eb8508ecb2a23b98b7c9f5",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1833",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "kathryne": {
+    "sprite": "1639",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1639.webp",
+    "sha256": "2a3a07506a4ed4dd2267e49ae9cb7cee2c9a0eb88abbde4c0eeac3d8fcc04a10",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1639",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "khalitzburg": {
+    "sprite": "khalitzburg",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/khalitzburg.webp",
+    "sha256": "c231d50ef96338716abbbdf5a9062e30eb175bd744386e4b286465c36bf7a194",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "khalitzburg",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "kingDramoh": {
+    "sprite": "kingdramoh",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/kingdramoh.webp",
+    "sha256": "fe311bd46861a4c7d8bf3e37fc5850f8dd78a0bb82216ac78826da7f1e7b7164",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "kingdramoh",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "kukre": {
+    "sprite": "1070",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1070.webp",
+    "sha256": "4f2bb33bb0280356704d2798de89a62a54fb6dd2e9e2e374f57d95d081ee7ef7",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1070",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "lavaGolem": {
+    "sprite": "1366",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1366.webp",
+    "sha256": "e7c337e94fa3d7b342c8362569e0eb46205a36a9bcde899e459fdd1edb5f3278",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1366",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "liMeMangRyang": {
+    "sprite": "1517",
+    "gameRepositoryPath": "public/assets/mobs/1517.webp",
+    "sha256": "beaeef8fa50f89543da42e46b10f7b7093188d348edf416d7c3183de7eea46f2",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1517",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "lunatic": {
+    "sprite": "1063",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1063.webp",
+    "sha256": "becc5261ca948ae4cbb7bc9af23ce4448e7c8dbf6dbb01d851c258c02631ed47",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1063",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "maeroThanatos": {
+    "sprite": "1706",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1706.webp",
+    "sha256": "43768fcdfe08c6a820c474e5130ed98c38a8a08d4d349a2b9e3031de85d6730e",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1706",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "magmaring": {
+    "sprite": "1836",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1836.webp",
+    "sha256": "611d0e2ed0b456e1540d55c3747260faeccaf93cc521d3da9226940e2a1e0352",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1836",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "mantis": {
+    "sprite": "1139",
+    "gameRepositoryPath": "public/assets/mobs/1139.webp",
+    "sha256": "0ac198fb1099422a7e8b61ad0575cc6c0d4b4fcf6964b66e6f24e5a2a1ec502e",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1139",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "margaretha": {
+    "sprite": "1637",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1637.webp",
+    "sha256": "92f29e20467a8dbdfc17ed8b7c1f9a800e0342771ebdfec7e106a9b7882a9bce",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1637",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "marina": {
+    "sprite": "1141",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1141.webp",
+    "sha256": "5bfc9a42bae36e646c38fbc290d484ecbf21e7f8c7c93e867ee0fb04a321bcd1",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1141",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "marineSphereOrb": {
+    "sprite": "marinesphere",
+    "gameRepositoryPath": "public/assets/mobs/1142.png",
+    "sha256": "0431b17e008ee6d27d60daf7075130af849772235d452577f938fa67affa9a99",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "marinesphere",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "marionette": {
+    "sprite": "1143",
+    "gameRepositoryPath": "public/assets/mobs/1143.webp",
+    "sha256": "e0325853a4a946156335d9bf8f27cd615573011d582070a85bc5d7a07f55c140",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1143",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "marse": {
+    "sprite": "1144",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1144.webp",
+    "sha256": "1048a66ba57a0998da3b4134b727c6401b50cb819f832a7fc5783a00f9d7c0ce",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1144",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "martin": {
+    "sprite": "1145",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1145.webp",
+    "sha256": "d7d77733ccdf97493b18b29044745bab9f7ffcc3c34e088228b3acdcb91f2348",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1145",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "megalodon": {
+    "sprite": "megalodon",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/megalodon.webp",
+    "sha256": "0be73270c2550f33fe2e86cd194c97de1e9ba58a0351e09a6c828f53d4c159a4",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "megalodon",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "merman": {
+    "sprite": "1264",
+    "gameRepositoryPath": "public/assets/mobs/1264.webp",
+    "sha256": "01633a8bbf946bde920342d22c4cfcc0023b495b480611c2d787787f1a90d98c",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1264",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "miGao": {
+    "sprite": "migao",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/migao.webp",
+    "sha256": "fe27e8f20f768de9d7d9d6dfc21bcd24c893d8d7fae69a404f36421a19833659",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "migao",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "minorous": {
+    "sprite": "1149",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1149.webp",
+    "sha256": "44ea939f4d4948fb72c4dabf786c4e81a8158261e69e23b8c7f2c6e17bbeac22",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1149",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "muka": {
+    "sprite": "1055",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1055.webp",
+    "sha256": "5e6b8be77b511a6bcfd7605d32ea7f509b1361f40e4d9cbaa93f6c79f6aa23d5",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1055",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "mummy": {
+    "sprite": "1041",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1041.webp",
+    "sha256": "8f0120b2a5d1b811044e85131f32faab41640fb0ce817f781df53917306ed512",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1041",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "mystCase": {
+    "sprite": "mystcase",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/mystcase.webp",
+    "sha256": "930e88cdf7607de873b3887a6761f674c16fa3da1a6d3343104c49922d6b2a81",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "mystcase",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "nineTail": {
+    "sprite": "1180",
+    "gameRepositoryPath": "public/assets/mobs/1180.webp",
+    "sha256": "125c0c46e32f2a634ef6800ca51117fc8575bb5fd8ed26358de2ba0ba258221f",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1180",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "obeaune": {
+    "sprite": "1044",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1044.webp",
+    "sha256": "d57fc64445b3b4308847cbaab6d56680d5b9ebfd72a46a28a518cefb2078f0d8",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1044",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "odiumThanatos": {
+    "sprite": "thanatos_odium",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/thanatos_odium.webp",
+    "sha256": "2a5d917ee6a20fbc07440f263c4c9ffd8afef1d4ee313aebea8e1ef1e1dfab27",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "thanatos_odium",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "orcArcher": {
+    "sprite": "1189",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1189.webp",
+    "sha256": "5391c71cf22fe683113ace626ac4ca84df4d8355f3f743accd915b09353a22a9",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1189",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "orcWarrior": {
+    "sprite": "1023",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1023.webp",
+    "sha256": "1952ce2de3e9b9dc7b1d5fd09e7a74db0b6a9b9e43e9784bb04405819bbae87c",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1023",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "pasana": {
+    "sprite": "1154",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1154.webp",
+    "sha256": "cfd484ced85a9511b13f3e32ab50b115a4f62f265c08d0dad52743261f40cd2f",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1154",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "peco": {
+    "sprite": "1019",
+    "gameRepositoryPath": "public/assets/mobs/1019.webp",
+    "sha256": "af716c6e0b2966e85c795fffc10bbee773c3e763c904ae2406b2cd01bb451a00",
+    "metadataCatalog": "public/assets/index.json",
+    "metadataKey": "1019",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "permeter": {
+    "sprite": "1314",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1314.webp",
+    "sha256": "72f754f2a1285cbb0ceee79f1a7291d4984a1280d3ec930fd470d0b851bc44ab",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1314",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "petit": {
+    "sprite": "1155",
+    "gameRepositoryPath": "public/assets/mobs/1155.webp",
+    "sha256": "706d8814d2d6ede55ba8e82bbc08453eaa3baa505f10995f0ac138dad4e41142",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1155",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "phen": {
+    "sprite": "phen",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/phen.webp",
+    "sha256": "a1bd3b3c320eab4bab7572336df49f1b94063d94b8d241d4309649d3c6a88b48",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "phen",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "phendark": {
+    "sprite": "phendark",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/phendark.webp",
+    "sha256": "4163523a69129498663bde1d0a9eb94ec8477e4b99586de73e6e5e976ca80a73",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "phendark",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "phreeoni": {
+    "sprite": "1159",
+    "gameRepositoryPath": "public/assets/mobs/1159.webp",
+    "sha256": "c77598ddd97dcf5edec91de5c631223c1475420a26e2d1d6375528ff91d5ee06",
+    "metadataCatalog": "public/assets/index.json",
+    "metadataKey": "1159",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "poisonSpore": {
+    "sprite": "1077",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1077.webp",
+    "sha256": "543d6487e612e634435bbbbffa11fd0787ec17d48f8a78207d96a4e1ca1c6feb",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1077",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "poporing": {
+    "sprite": "1031",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1031.webp",
+    "sha256": "a5d72c39e416d1e11989386e9e01072385a4aa7346d5d0a83bbe966ad958b98a",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1031",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "poring": {
+    "sprite": "1002",
+    "gameRepositoryPath": "public/assets/mobs/1002.webp",
+    "sha256": "22bf967c52b034131fdb810f84e3135ad9dd4781c9370097eb7c2393135e7847",
+    "metadataCatalog": "public/assets/index.json",
+    "metadataKey": "1002",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "pupa": {
+    "sprite": "1008",
+    "gameRepositoryPath": "public/assets/mobs/1008.webp",
+    "sha256": "8f41c49ca5f2622ac7bc17530d158e89a656a28e6f524d44468394f463ce08c2",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1008",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "raydric": {
+    "sprite": "raydric",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/raydric.webp",
+    "sha256": "fd8f916d5b5af0a05de5f48b860ffa00e554b7156a83e3418a6d1710b0b2a8c2",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "raydric",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "rocker": {
+    "sprite": "1052",
+    "gameRepositoryPath": "public/assets/mobs/1052.webp",
+    "sha256": "0d4390b89160fc2187f0dafd963d4bce05ed5d724d28327fd0d4c62a3560a92c",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1052",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "rybio": {
+    "sprite": "rybio",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/rybio.webp",
+    "sha256": "83023f528afb1c68140480eef4b3f5930ee4ef2c2c4f9779d8d1c701c5124c0c",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "rybio",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "salamander": {
+    "sprite": "1831",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1831.webp",
+    "sha256": "44429f670e33c6c9c7f03cf9b77ccf125b8c56abc6f38bc3a7bdc4973371bf52",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1831",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "sandman": {
+    "sprite": "1165",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1165.webp",
+    "sha256": "202205be0c2d23b84c15251ef22bd7eb90dfdf2765ceb9616df45f122a77f979",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1165",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "savage": {
+    "sprite": "1166",
+    "gameRepositoryPath": "public/assets/mobs/1166.webp",
+    "sha256": "e2ae20736674a6773ad7103c29d9ffc7c300cd29e014adb8e1ad098491cefe81",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1166",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "savageBabe": {
+    "sprite": "1167",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1167.webp",
+    "sha256": "430d44d19e93295285d87b48012a3306ef354d53200fb348be082e8def9e7cc6",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1167",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "scorpion": {
+    "sprite": "1001",
+    "gameRepositoryPath": "public/assets/mobs/1001.webp",
+    "sha256": "8efa1e89d427b154df8f8ea24147cd83078c99bbee87ef059ce1c69b3169e8df",
+    "metadataCatalog": "public/assets/index.json",
+    "metadataKey": "1001",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "seaOtter": {
+    "sprite": "1323",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1323.webp",
+    "sha256": "873732aea61b6a552dc5b927702b35dac95ea7a02afe839aff3ba7eee6956b99",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1323",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "sedora": {
+    "sprite": "sedora",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/sedora.webp",
+    "sha256": "8ae22150439547272f09248b5caced46339dfd3239459615a6d52b3d465f70c0",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "sedora",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "seyren": {
+    "sprite": "1634",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1634.webp",
+    "sha256": "e2a0767386cab2fe1514044d50effb6591297b20d178ed24c7dc1acf809dc869",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1634",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "sidewinder": {
+    "sprite": "sidewinder",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/sidewinder.webp",
+    "sha256": "dcc19339deaa7b3de02c217ce48aa4eaefc6424532149f63d2597350e01324dc",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "sidewinder",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "siroma": {
+    "sprite": "siroma",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/siroma.webp",
+    "sha256": "54b65c7ceebd0920496354f9ea3f3552e9b862f46d1542ac02547af143a2c41b",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "siroma",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "skeleton": {
+    "sprite": "1016",
+    "gameRepositoryPath": "public/assets/mobs/1016.webp",
+    "sha256": "32f52ff893108e37cde5c6b01af7eb5bf8c4158cbf676fd1d1ee0201449a71e7",
+    "metadataCatalog": "public/assets/index.json",
+    "metadataKey": "1016",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "skeletonSoldier": {
+    "sprite": "1076",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1076.webp",
+    "sha256": "71ed9afe5bac40f6262c5b5e7e57f5e4360eece3d91da900d17757ee196e73c8",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1076",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "skeletonWorker": {
+    "sprite": "1169",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1169.webp",
+    "sha256": "9b8cb6302cc0cd5588b5697d0cbec13ecf57e5de7fb6d1420c6fd6eba5252662",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1169",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "smokie": {
+    "sprite": "1056",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1056.webp",
+    "sha256": "5738d2e283f3c22c0764ba3192701525350462cbc09a28015b370bdb385929cf",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1056",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "snowier": {
+    "sprite": "1775",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1775.webp",
+    "sha256": "f6f7d0e04723d7bb61d9fd7b001187eaedd1d4df2a167b52219a84e60a995253",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1775",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "sohee": {
+    "sprite": "1170",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1170.webp",
+    "sha256": "ad3bce9bdfda5edbcf994a8dd09e0c2bf41cf7cf43c0292f7052ab1d782d0cc8",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1170",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "spore": {
+    "sprite": "1014",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1014.webp",
+    "sha256": "75b59873010e893e840fe0b4dead8baba76552a208835df235edce33360661b6",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1014",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "stalacticGolem": {
+    "sprite": "1278",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1278.webp",
+    "sha256": "9a2c5c5c045028f2163240445306e067620cadb760654371c04654b0529873e5",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1278",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "stemWorm": {
+    "sprite": "1215",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1215.webp",
+    "sha256": "03bc53f127f442e946c5d601ba855264ad6b5412c83ae32b1454e3fd31916c5e",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1215",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "succubus": {
+    "sprite": "succubus",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/succubus.webp",
+    "sha256": "c96a60ea63bc88863e342e4d8ebb9d67b83070bec58150f05f44147cf5138eed",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "succubus",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "tarou": {
+    "sprite": "1175",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1175.webp",
+    "sha256": "6de8d51d8eea94e81934ce8eee11b3679985ed95b817d6977dc2b629274b2eed",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1175",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "thanatos": {
+    "sprite": "1708",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1708.webp",
+    "sha256": "a3d0c3d010506ec766377eaa46a4342c2d489fe70b8d555ad1b53e363a85524c",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1708",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "thiefBug": {
+    "sprite": "1051",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1051.webp",
+    "sha256": "fd8b893de258a7f4e616e43deb43368c40e65de311688fb7015cdf56f8a741fa",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1051",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "tirfing": {
+    "sprite": "1204",
+    "gameRepositoryPath": "public/assets/mobs/1204.webp",
+    "sha256": "063a1cae34b84f89c0990a11976103db9e57919938e7ba79c0af49e38ce76120",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1204",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "uzhas": {
+    "sprite": "uzhas",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/uzhas.webp",
+    "sha256": "b0b28d4ce7ca059654b4aa7bbe5f2c30119e1f2020287fe8c81c791315675da9",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "uzhas",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "vanberk": {
+    "sprite": "1771",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1771.webp",
+    "sha256": "d8ebbcaa5da9b054ff48d7d1fd8ee83dbfc6aae91be13168bbc11fc3ff9d806e",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1771",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "vanilmirth": {
+    "sprite": "vanilmirth",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/vanilmirth.webp",
+    "sha256": "4efcbe096fc6fd642cdbdc8f530f6141c3733b2498fdac1f67f8ea365a12d10a",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "vanilmirth",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "whisper": {
+    "sprite": "1179",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1179.webp",
+    "sha256": "cb4c1cca51e79a28c6d0e9c53a874e8bfa8e038af2df6044d5029cef1c844129",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1179",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "willow": {
+    "sprite": "1010",
+    "gameRepositoryPath": "public/assets/mobs/1010.webp",
+    "sha256": "a1d63d3ee5e5e08f287c876ae068b296368f40e5389c3f94142bc57e66941f50",
+    "metadataCatalog": "public/assets/index.json",
+    "metadataKey": "1010",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "wolf": {
+    "sprite": "1013",
+    "gameRepositoryPath": "public/assets/mobs/1013.webp",
+    "sha256": "3db1c67f294e5d86afbf4981d25883d7862897a9ca9711f33de6045973d2e5ea",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1013",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "woodie": {
+    "sprite": "woodie",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/woodie.webp",
+    "sha256": "9f18abd54a4b8b598f7fdffb1566e38a94ae0f76783fbb1af23028fc4d479207",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "woodie",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "wootan": {
+    "sprite": "wootan",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/wootan.webp",
+    "sha256": "e65599fbbda4636f8b64c017514078098c7cd2db33f8cb3b6471aa5af3487dcd",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "wootan",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "wraith": {
+    "sprite": "1192",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1192.webp",
+    "sha256": "547805636ba0e8a69516284a46325e86de721aba43afba86bff3f2c38d336730",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1192",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "wreckSkeleton": {
+    "sprite": "1076",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1076.webp",
+    "sha256": "71ed9afe5bac40f6262c5b5e7e57f5e4360eece3d91da900d17757ee196e73c8",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1076",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "yoyo": {
+    "sprite": "1057",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1057.webp",
+    "sha256": "64edc25fb4ea0b733c539ca2ce94abc5e2e2b956c8e274c9e4c2ed4feda7c22d",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1057",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "zenorc": {
+    "sprite": "1177",
+    "gameRepositoryPath": "public/assets/dungeon-mobs/1177.webp",
+    "sha256": "f4a9b161bf44ceb6922ab7035453d6b31086842483c3c8fa70a42b0c651bb7bb",
+    "metadataCatalog": "public/assets/dungeon-mobs/catalog.json",
+    "metadataKey": "1177",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  },
+  "zombie": {
+    "sprite": "1015",
+    "gameRepositoryPath": "public/assets/mobs/1015.webp",
+    "sha256": "a93d6db71bb9e1bc58cf923f0cbce6245d5d5e5153fde6fc5cc9086f9ca053a2",
+    "metadataCatalog": "public/assets/index.json",
+    "metadataKey": "1015",
+    "policy": "reuse native pixels, layers, relative proportions and action timings"
+  }
+}

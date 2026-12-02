@@ -1,0 +1,29 @@
+{
+  "id": "rachel-lighthalzen",
+  "name": "Rachel & Lighthalzen",
+  "destinations": [
+    "audhumbla-tundra",
+    "ice-dungeon",
+    "ice-sanctum",
+    "rachel-nave",
+    "rachel-sanctuary",
+    "rachel-inner",
+    "biolabs-1f",
+    "biolabs-2f",
+    "biolabs-arcane",
+    "biolabs-vanguard",
+    "biolabs-crucible",
+    "biolabs-3f"
+  ],
+  "sources": [
+    "ice_dun02",
+    "ice_dun03",
+    "lhz_dun01",
+    "lhz_dun02",
+    "lhz_dun03",
+    "ra_fild01",
+    "ra_san01",
+    "ra_san03",
+    "ra_san05"
+  ]
+}
