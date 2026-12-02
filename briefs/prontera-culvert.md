@@ -1,5 +1,9 @@
 # Prontera Culvert
 
+## Implementation status: existing pilot - inspect and improve
+
+**Prontera Culvert (`prontera-culvert` / `prt_sewb1`) was implemented in merged Ragna-Tactics PR #33.** Start from the current game integration branch and inspect its existing map code, assets and navigation. Improve that implementation; do not remove it, duplicate the destination or replace it wholesale without a documented technical reason. Its inclusion here is an improvement assignment, not a missing-map claim. Building/tree size and occlusion and automatic navigation/combat still need review. Keep actor-to-mob proportions unchanged.
+
 Destination: `prontera-culvert` · region `prontera` · Dungeon · Base level 5–10.
 
 ## Source decision

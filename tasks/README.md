@@ -1,5 +1,23 @@
 # Small agent assignments
 
+## Existing maps: improve the implementation already in the game
+
+PR #33 in Ragna-Tactics already integrated these three native-source map pilots:
+
+| Destination ID | Map | Source | Assignment |
+|---|---|---|---|
+| `meadow` | South Prontera | `prt_fild08` | `task-01` |
+| `forest` | Payon Forest | `pay_fild01` | `task-07` |
+| `prontera-culvert` | Prontera Culvert | `prt_sewb1` | `task-02` |
+
+For these maps, inspect the current Ragna-Tactics integration branch and existing renderer, assets and navigation first. Preserve and improve that implementation. Do not delete it, create a duplicate destination, or rebuild/replace it merely because it appears in this asset catalog. A replacement requires a concrete technical reason documented in the PR. Existing implementation does not mean final acceptance: check automatic navigation/combat, building AND tree proportions, spacing, canopy/roof occlusion and actor visibility. Keep current character-to-mob proportions and game balance.
+
+For every other assignment, inspect the current game first too: these are existing game destinations whose native scenery needs implementation or adaptation, not permission to recreate IDs, balance or progression. Another agent may already have changed the destination since this handoff.
+
+Task numbers refer to assignment files, not individual maps. To delegate the next group, change `task-01` to `task-02`, `task-03`, etc.; keep all shared instructions. Claim an assignment before editing and submit each map independently.
+
+The current Git repository's AGENTS.md, task files and briefs take precedence over older brief snapshots bundled in release ZIPs. ZIPs provide source assets; read the latest repo notes before building. The three pilot maps remain in the inventory for review and improvement; none was removed from the game by this handoff.
+
 Default: 3 maps per assignment; complex groups use 2. Each map has a separate checkpoint. Tasks can run independently once shared rendering/navigation interfaces are agreed.
 
 | Task | Region | Maps |

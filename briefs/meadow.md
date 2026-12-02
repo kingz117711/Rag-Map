@@ -1,5 +1,9 @@
 # South Prontera
 
+## Implementation status: existing pilot - inspect and improve
+
+**South Prontera (`meadow` / `prt_fild08`) was implemented in merged Ragna-Tactics PR #33.** Start from the current game integration branch and inspect its existing map code, assets and navigation. Improve that implementation; do not remove it, duplicate the destination or replace it wholesale without a documented technical reason. Its inclusion here is an improvement assignment, not a missing-map claim. Building/tree size and occlusion and automatic navigation/combat still need review. Keep actor-to-mob proportions unchanged.
+
 Destination: `meadow` · region `prontera` · Field · Base level 1–4.
 
 ## Source decision
