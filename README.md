@@ -39,8 +39,8 @@ No remote repository, release, deployment or completed map is implied by these f
 
 ## Publish from your authenticated PowerShell
 
-Run `Publish-Assets.cmd`. It verifies the packages, creates the private
-`kingz117711/Ragna-Tactics-Assets` repository if absent, pushes metadata and
+Run `Publish-Assets.cmd`. It verifies the packages, uses your existing
+`kingz117711/Rag-Map` repository, pushes metadata and
 previews, and uploads the ten archives to release `map-sources-v2`. Existing
 release files are not overwritten. Run `Publish-Assets.cmd --verify-only`
 to check packages without contacting GitHub.
@@ -48,6 +48,8 @@ to check packages without contacting GitHub.
 Standalone tree/building sprites have not been mass-baked at an arbitrary size.
 Native textured geometry is included; `scripts/bake_scenery.py` bakes explicitly
 selected objects after the agent chooses and reviews their scale.
+
+Repository: https://github.com/kingz117711/Rag-Map
 
 ## Small build assignments
 

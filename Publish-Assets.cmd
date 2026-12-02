@@ -24,34 +24,37 @@ if errorlevel 1 (
   echo Run this from the PowerShell session where GitHub CLI login succeeded.
   exit /b 1
 )
-gh repo view kingz117711/Ragna-Tactics-Assets --json nameWithOwner >nul 2>nul
+gh repo view kingz117711/Rag-Map --json nameWithOwner >nul 2>nul
 if errorlevel 1 (
-  gh repo create kingz117711/Ragna-Tactics-Assets --private --source . --remote origin --push --description "Verified native map assets and agent build briefs for Ragna Tactics"
-  if errorlevel 1 exit /b 1
-) else (
-  set "assetOrigin="
-  for /f "delims=" %%U in ('git remote get-url origin 2^>nul') do set "assetOrigin=%%U"
+  echo Cannot access kingz117711/Rag-Map. Check the authenticated GitHub account.
+  exit /b 1
 )
+git remote get-url origin >nul 2>nul
+if errorlevel 1 (
+  git remote add origin https://github.com/kingz117711/Rag-Map.git
+  if errorlevel 1 exit /b 1
+)
+
 git remote get-url origin > ".git\asset-origin.txt"
-findstr /x /c:"https://github.com/kingz117711/Ragna-Tactics-Assets.git" /c:"https://github.com/kingz117711/Ragna-Tactics-Assets" ".git\asset-origin.txt" >nul
+findstr /x /c:"https://github.com/kingz117711/Rag-Map.git" /c:"https://github.com/kingz117711/Rag-Map" ".git\asset-origin.txt" >nul
 if errorlevel 1 (
   echo The existing origin does not match the prepared asset repository. Stop and review it.
   exit /b 1
 )
 git push -u origin main
 if errorlevel 1 exit /b 1
-gh release view map-sources-v2 --repo kingz117711/Ragna-Tactics-Assets >nul 2>nul
+gh release view map-sources-v2 --repo kingz117711/Rag-Map >nul 2>nul
 if errorlevel 1 (
-  gh release create map-sources-v2 --repo kingz117711/Ragna-Tactics-Assets --target main --title "Native map source handoff v2" --notes-file docs/RELEASE-NOTES.md
+  gh release create map-sources-v2 --repo kingz117711/Rag-Map --target main --title "Native map source handoff v2" --notes-file docs/RELEASE-NOTES.md
   if errorlevel 1 exit /b 1
 )
-gh release view map-sources-v2 --repo kingz117711/Ragna-Tactics-Assets --json assets --jq ".assets[].name" > ".git\uploaded-assets.txt"
+gh release view map-sources-v2 --repo kingz117711/Rag-Map --json assets --jq ".assets[].name" > ".git\uploaded-assets.txt"
 if errorlevel 1 exit /b 1
 for %%F in ("packages\*.zip" "packages\SHA256SUMS.txt") do (
   findstr /x /c:"%%~nxF" ".git\uploaded-assets.txt" >nul
   if errorlevel 1 (
-    gh release upload map-sources-v2 "%%~fF" --repo kingz117711/Ragna-Tactics-Assets
+    gh release upload map-sources-v2 "%%~fF" --repo kingz117711/Rag-Map
     if errorlevel 1 exit /b 1
   )
 )
-echo Published: https://github.com/kingz117711/Ragna-Tactics-Assets/releases/tag/map-sources-v2
+echo Published: https://github.com/kingz117711/Rag-Map/releases/tag/map-sources-v2
