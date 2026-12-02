@@ -1,16 +1,14 @@
 @echo off
 setlocal DisableDelayedExpansion
 cd /d "%~dp0"
-set "GIT_CONFIG_COUNT=4"
+set "GIT_CONFIG_COUNT=2"
 set "GIT_CONFIG_KEY_0=safe.directory"
 set "GIT_CONFIG_VALUE_0=%CD%"
 set "GIT_CONFIG_KEY_1=http.sslBackend"
 set "GIT_CONFIG_VALUE_1=openssl"
-set "GIT_CONFIG_KEY_2=credential.helper"
-set "GIT_CONFIG_VALUE_2="
-set "GIT_CONFIG_KEY_3=credential.helper"
-set "GIT_CONFIG_VALUE_3=!gh auth git-credential"
 python scripts/check_release.py
+if errorlevel 1 exit /b 1
+git rev-parse --is-inside-work-tree >nul
 if errorlevel 1 exit /b 1
 if /I "%~1"=="--verify-only" exit /b 0
 set "assetDirty="
@@ -41,7 +39,7 @@ if errorlevel 1 (
   echo The existing origin does not match the prepared asset repository. Stop and review it.
   exit /b 1
 )
-git push -u origin main
+git -c credential.helper= -c "credential.helper=!gh auth git-credential" push -u origin main
 if errorlevel 1 exit /b 1
 gh release view map-sources-v2 --repo kingz117711/Rag-Map >nul 2>nul
 if errorlevel 1 (
