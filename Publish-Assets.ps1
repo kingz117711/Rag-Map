@@ -31,8 +31,9 @@ try {
     Invoke-Checked 'gh' @('auth','status')
     Invoke-Checked 'gh' @('repo','view',$repo,'--json','nameWithOwner')
     Invoke-Checked 'git' @('-c','credential.helper=','-c','credential.helper=!gh auth git-credential','push','-u','origin','main')
-    & gh release view $release --repo $repo *> $null
-    if ($LASTEXITCODE -ne 0) {
+    $releaseListJson = Invoke-Checked 'gh' @('release','list','--repo',$repo,'--limit','100','--json','tagName')
+    $releaseList = @(($releaseListJson -join "`n") | ConvertFrom-Json)
+    if (-not @($releaseList | Where-Object { $_.tagName -ceq $release }).Count) {
         Invoke-Checked 'gh' @('release','create',$release,'--repo',$repo,'--target','main','--title','Native map source handoff v2','--notes-file','docs/RELEASE-NOTES.md')
     }
     $remoteJson = Invoke-Checked 'gh' @('release','view',$release,'--repo',$repo,'--json','assets')
