@@ -11,7 +11,7 @@ class Handler(SimpleHTTPRequestHandler):
         name=unquote(urlsplit(self.path).path)
         if name=='/':self.path='/viewer/index.html';name=self.path
         parts=PurePosixPath(name).parts[1:]
-        if any(p.startswith('.') for p in parts) or not parts or parts[0] not in ['viewer','catalog','briefs','regions','source-assets','packages']:
+        if any(p.startswith('.') for p in parts) or not parts or parts[0] not in ['viewer','catalog','briefs','regions','source-assets','packages','tasks','docs']:
             self.send_error(403);return
         super().do_GET()
     def end_headers(self):self.send_header('Cache-Control','no-store');super().end_headers()

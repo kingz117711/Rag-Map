@@ -41,10 +41,14 @@ No remote repository, release, deployment or completed map is implied by these f
 
 Run `Publish-Assets.cmd`. It verifies the packages, creates the private
 `kingz117711/Ragna-Tactics-Assets` repository if absent, pushes metadata and
-previews, and uploads the ten archives to release `map-sources-v1`. Existing
+previews, and uploads the ten archives to release `map-sources-v2`. Existing
 release files are not overwritten. Run `Publish-Assets.cmd --verify-only`
 to check packages without contacting GitHub.
 
 Standalone tree/building sprites have not been mass-baked at an arbitrary size.
 Native textured geometry is included; `scripts/bake_scenery.py` bakes explicitly
 selected objects after the agent chooses and reviews their scale.
+
+## Small build assignments
+
+Start at tasks/README.md: 31 assignments covering all 81 destinations, generally 3 maps each or 2 for complex groups. Review each map independently. Follow docs/NAVIGATION-POLICY.md to revise native paths for automatic farming. Ten regional archives organize downloads; they are not build batches.

@@ -1,20 +1,12 @@
-# Agent build order
+# Agent build handoff
 
-1. Read your region file and destination briefs. Exact matches still need visual review.
-2. Verify and inspect the decoded source, geometry preview, any cached minimap, texture atlas and model chunks.
-3. Plan native layout registration, arrival, hunting pockets and any source warps.
-4. Resolve building AND tree proportions, canopy/roof footprints, spacing and
-   visibility with a normal actor/mob pair. Do not shrink actors to fit scenery.
-5. Integrate only assigned destination files in the game; coordinate renderer work.
-6. Check movement, collision, feet/height, minimap, picking, combat, saves and phone view.
-7. Submit real gameplay captures plus tests and a scoped PR. An asset export is not a playable map.
+Use tasks/README.md and catalog/tasks.json to choose an unclaimed assignment. Default: three maps per task, two in complex groups. Regional packages are download/storage groups only; agents do not need to build an entire region.
 
-Batch by region. Prontera has nine destinations; Byalan/Mjolnir, Payon, Alberta,
-Morroc and Al De Baran/Glast Heim have six each; Ant Hell/Pyramids and Geffen/Orc
-have nine each. Split Juno/Hugel into its first and last six; split Rachel/
-Lighthalzen into Ice/Sanctuary six and Biolabs six. This gives twelve agent batches.
+1. Read each destination brief, source preview, NAVIGATION-POLICY.md and SCALE-AND-VISIBILITY.md.
+2. Sketch a connected gameplay layout using native scenery. Revise paths, joins and area size for automatic farming. Document departures from native topology.
+3. Verify arrival, target reachability, pursuit, all hunting areas and exits before scenery polish.
+4. Review buildings AND trees against the unchanged actor/mob pair: proportions, spacing, canopy/roof footprint and foreground visibility.
+5. Submit one map checkpoint with gameplay evidence and relevant checks. Continue to the next assigned map after that checkpoint; do not hold all output until the batch is done.
+6. Coordinate shared engine changes with the integration owner. Keep map changes scoped and preserve progression, species, saves and current balance.
 
-Preserve each brief's requested identity, but do not assert that named windmills,
-canals or shrines exist until source inspection. Record missing set dressing.
-Authored variants need distinct sections/routes/encounters from their shared source.
-The current three-map pilot is a reference implementation, not final proportion approval.
+Six authored destinations share sources; adapt them into distinct playable layouts. Exact source IDs are not visual or gameplay approval. The existing three-map pilot does not establish accepted scenery proportions.

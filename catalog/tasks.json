@@ -1,0 +1,362 @@
+[
+  {
+    "id": "task-01",
+    "region": "prontera",
+    "destinations": [
+      "meadow",
+      "meadow-west",
+      "meadow-east"
+    ],
+    "status": "ready-for-agent",
+    "maximumMaps": 3,
+    "checkpoint": "one reviewed map at a time"
+  },
+  {
+    "id": "task-02",
+    "region": "prontera",
+    "destinations": [
+      "prontera-culvert",
+      "prontera-culvert-2f",
+      "prontera-culvert-4f"
+    ],
+    "status": "ready-for-agent",
+    "maximumMaps": 3,
+    "checkpoint": "one reviewed map at a time"
+  },
+  {
+    "id": "task-03",
+    "region": "prontera",
+    "destinations": [
+      "labyrinth-outer",
+      "labyrinth-2f"
+    ],
+    "status": "ready-for-agent",
+    "maximumMaps": 2,
+    "checkpoint": "one reviewed map at a time"
+  },
+  {
+    "id": "task-04",
+    "region": "prontera",
+    "destinations": [
+      "arena"
+    ],
+    "status": "ready-for-agent",
+    "maximumMaps": 1,
+    "checkpoint": "one reviewed map at a time"
+  },
+  {
+    "id": "task-05",
+    "region": "byalan-mjolnir",
+    "destinations": [
+      "byalan-grotto",
+      "byalan-dungeon",
+      "byalan-abyss"
+    ],
+    "status": "ready-for-agent",
+    "maximumMaps": 3,
+    "checkpoint": "one reviewed map at a time"
+  },
+  {
+    "id": "task-06",
+    "region": "byalan-mjolnir",
+    "destinations": [
+      "mjolnir-shaft",
+      "mjolnir-dead-pit",
+      "mjolnir-foundry"
+    ],
+    "status": "ready-for-agent",
+    "maximumMaps": 3,
+    "checkpoint": "one reviewed map at a time"
+  },
+  {
+    "id": "task-07",
+    "region": "payon-alberta",
+    "destinations": [
+      "forest",
+      "forest-bamboo",
+      "forest-ridge"
+    ],
+    "status": "ready-for-agent",
+    "maximumMaps": 3,
+    "checkpoint": "one reviewed map at a time"
+  },
+  {
+    "id": "task-08",
+    "region": "payon-alberta",
+    "destinations": [
+      "payon",
+      "payon-shrine",
+      "payon-sanctum"
+    ],
+    "status": "ready-for-agent",
+    "maximumMaps": 3,
+    "checkpoint": "one reviewed map at a time"
+  },
+  {
+    "id": "task-09",
+    "region": "alberta-islands",
+    "destinations": [
+      "sunken-quay",
+      "sunken-ship"
+    ],
+    "status": "ready-for-agent",
+    "maximumMaps": 2,
+    "checkpoint": "one reviewed map at a time"
+  },
+  {
+    "id": "task-10",
+    "region": "alberta-islands",
+    "destinations": [
+      "sunken-captain",
+      "turtle-shore",
+      "turtle-island"
+    ],
+    "status": "ready-for-agent",
+    "maximumMaps": 3,
+    "checkpoint": "one reviewed map at a time"
+  },
+  {
+    "id": "task-11",
+    "region": "alberta-islands",
+    "destinations": [
+      "turtle-palace"
+    ],
+    "status": "ready-for-agent",
+    "maximumMaps": 1,
+    "checkpoint": "one reviewed map at a time"
+  },
+  {
+    "id": "task-12",
+    "region": "morroc",
+    "destinations": [
+      "morroc",
+      "morroc-mesa",
+      "morroc-oasis"
+    ],
+    "status": "ready-for-agent",
+    "maximumMaps": 3,
+    "checkpoint": "one reviewed map at a time"
+  },
+  {
+    "id": "task-13",
+    "region": "morroc",
+    "destinations": [
+      "lair-badlands",
+      "lair-dunes"
+    ],
+    "status": "ready-for-agent",
+    "maximumMaps": 2,
+    "checkpoint": "one reviewed map at a time"
+  },
+  {
+    "id": "task-14",
+    "region": "morroc",
+    "destinations": [
+      "lair"
+    ],
+    "status": "ready-for-agent",
+    "maximumMaps": 1,
+    "checkpoint": "one reviewed map at a time"
+  },
+  {
+    "id": "task-15",
+    "region": "ant-hell-pyramid",
+    "destinations": [
+      "ant-hell",
+      "ant-hell-2f",
+      "ant-hell-hive"
+    ],
+    "status": "ready-for-agent",
+    "maximumMaps": 3,
+    "checkpoint": "one reviewed map at a time"
+  },
+  {
+    "id": "task-16",
+    "region": "ant-hell-pyramid",
+    "destinations": [
+      "pyramid-1f",
+      "pyramid-dungeon"
+    ],
+    "status": "ready-for-agent",
+    "maximumMaps": 2,
+    "checkpoint": "one reviewed map at a time"
+  },
+  {
+    "id": "task-17",
+    "region": "ant-hell-pyramid",
+    "destinations": [
+      "pyramid-crypt",
+      "sphinx-hall"
+    ],
+    "status": "ready-for-agent",
+    "maximumMaps": 2,
+    "checkpoint": "one reviewed map at a time"
+  },
+  {
+    "id": "task-18",
+    "region": "ant-hell-pyramid",
+    "destinations": [
+      "sphinx",
+      "sphinx-sanctum"
+    ],
+    "status": "ready-for-agent",
+    "maximumMaps": 2,
+    "checkpoint": "one reviewed map at a time"
+  },
+  {
+    "id": "task-19",
+    "region": "geffen-aldebaran",
+    "destinations": [
+      "geffen-cellar",
+      "geffen-dungeon",
+      "geffen-nightmare"
+    ],
+    "status": "ready-for-agent",
+    "maximumMaps": 3,
+    "checkpoint": "one reviewed map at a time"
+  },
+  {
+    "id": "task-20",
+    "region": "geffen-aldebaran",
+    "destinations": [
+      "orc-outpost",
+      "orc-village",
+      "orc-stronghold"
+    ],
+    "status": "ready-for-agent",
+    "maximumMaps": 3,
+    "checkpoint": "one reviewed map at a time"
+  },
+  {
+    "id": "task-21",
+    "region": "geffen-aldebaran",
+    "destinations": [
+      "orc-crypt",
+      "orc-dungeon",
+      "orc-altar"
+    ],
+    "status": "ready-for-agent",
+    "maximumMaps": 3,
+    "checkpoint": "one reviewed map at a time"
+  },
+  {
+    "id": "task-22",
+    "region": "aldebaran-glast",
+    "destinations": [
+      "clock-belfry",
+      "clock-tower",
+      "clock-basement"
+    ],
+    "status": "ready-for-agent",
+    "maximumMaps": 3,
+    "checkpoint": "one reviewed map at a time"
+  },
+  {
+    "id": "task-23",
+    "region": "aldebaran-glast",
+    "destinations": [
+      "glast-prison",
+      "glast-churchyard",
+      "glast-heim"
+    ],
+    "status": "ready-for-agent",
+    "maximumMaps": 3,
+    "checkpoint": "one reviewed map at a time"
+  },
+  {
+    "id": "task-24",
+    "region": "juno-hugel",
+    "destinations": [
+      "juno-gorge",
+      "juno-field",
+      "hugel-woods"
+    ],
+    "status": "ready-for-agent",
+    "maximumMaps": 3,
+    "checkpoint": "one reviewed map at a time"
+  },
+  {
+    "id": "task-25",
+    "region": "juno-hugel",
+    "destinations": [
+      "magma-dungeon",
+      "magma-2f",
+      "thor-volcano"
+    ],
+    "status": "ready-for-agent",
+    "maximumMaps": 3,
+    "checkpoint": "one reviewed map at a time"
+  },
+  {
+    "id": "task-26",
+    "region": "juno-hugel",
+    "destinations": [
+      "abyss-shore",
+      "abyss-lake",
+      "abyss-sanctum"
+    ],
+    "status": "ready-for-agent",
+    "maximumMaps": 3,
+    "checkpoint": "one reviewed map at a time"
+  },
+  {
+    "id": "task-27",
+    "region": "juno-hugel",
+    "destinations": [
+      "thanatos-gallery",
+      "thanatos-choir",
+      "thanatos-tower"
+    ],
+    "status": "ready-for-agent",
+    "maximumMaps": 3,
+    "checkpoint": "one reviewed map at a time"
+  },
+  {
+    "id": "task-28",
+    "region": "rachel-lighthalzen",
+    "destinations": [
+      "audhumbla-tundra",
+      "ice-dungeon",
+      "ice-sanctum"
+    ],
+    "status": "ready-for-agent",
+    "maximumMaps": 3,
+    "checkpoint": "one reviewed map at a time"
+  },
+  {
+    "id": "task-29",
+    "region": "rachel-lighthalzen",
+    "destinations": [
+      "rachel-nave",
+      "rachel-sanctuary",
+      "rachel-inner"
+    ],
+    "status": "ready-for-agent",
+    "maximumMaps": 3,
+    "checkpoint": "one reviewed map at a time"
+  },
+  {
+    "id": "task-30",
+    "region": "rachel-lighthalzen",
+    "destinations": [
+      "biolabs-1f",
+      "biolabs-2f",
+      "biolabs-arcane"
+    ],
+    "status": "ready-for-agent",
+    "maximumMaps": 3,
+    "checkpoint": "one reviewed map at a time"
+  },
+  {
+    "id": "task-31",
+    "region": "rachel-lighthalzen",
+    "destinations": [
+      "biolabs-vanguard",
+      "biolabs-crucible",
+      "biolabs-3f"
+    ],
+    "status": "ready-for-agent",
+    "maximumMaps": 3,
+    "checkpoint": "one reviewed map at a time"
+  }
+]

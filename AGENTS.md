@@ -21,3 +21,5 @@ simulation, save migrations and four-hour cap. Do not add multiplayer/backend sc
 Coordinate shared renderer/navigation changes with the integration owner. A regional
 agent owns its destination packages, not global sprite scale or other regions.
 Document provenance, source-to-game transform, anchors, limitations and actual tests.
+
+Read docs/NAVIGATION-POLICY.md: native paths may be revised for automatic navigation. This supersedes any requirement to preserve native playable topology. Default assignment is three destinations, two for complex layouts; each map has an independent review checkpoint and scoped commit/PR. Regional download archives are storage groups, not required build batches.

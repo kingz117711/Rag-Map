@@ -5,8 +5,8 @@
       "region": "prontera",
       "name": "Prontera & Izlude",
       "file": "Ragna-Tactics-prontera.zip",
-      "bytes": 48402217,
-      "sha256": "160e91f494dff4fd5b348e28ab8f5381b361d0df98d829760d8393dc5b276997",
+      "bytes": 48414286,
+      "sha256": "7219e76164c3300b2a51da5ba845db714ed794d1e531003c39ad07ea755e42b8",
       "destinations": [
         "meadow",
         "meadow-west",
@@ -28,15 +28,15 @@
         "prt_sewb2",
         "prt_sewb4"
       ],
-      "entries": 246,
+      "entries": 254,
       "zipCrcVerified": true
     },
     {
       "region": "byalan-mjolnir",
       "name": "Byalan & Mt. Mjolnir",
       "file": "Ragna-Tactics-byalan-mjolnir.zip",
-      "bytes": 63247996,
-      "sha256": "c78264683795052f8c8cde1e767d573b7fa86f944253c750a27c908584de676a",
+      "bytes": 63256868,
+      "sha256": "c75bd44ca346d6b42f85f89a0deef8d63fb931e356a257a182653d769dfe4e3a",
       "destinations": [
         "byalan-grotto",
         "byalan-dungeon",
@@ -53,15 +53,15 @@
         "mjo_dun02",
         "mjo_dun03"
       ],
-      "entries": 187,
+      "entries": 193,
       "zipCrcVerified": true
     },
     {
       "region": "payon-alberta",
       "name": "Payon",
       "file": "Ragna-Tactics-payon-alberta.zip",
-      "bytes": 57144201,
-      "sha256": "4c81d8b5c9beb71fd6b32b6d597244649aa73d3269101bd4b092b8eb6b1d2247",
+      "bytes": 57153033,
+      "sha256": "c431fb51b6ab1817b0118460d62f2f6525177e3ea6d91b264790b8cbe2004b0c",
       "destinations": [
         "forest",
         "forest-bamboo",
@@ -78,15 +78,15 @@
         "pay_fild08",
         "pay_fild10"
       ],
-      "entries": 195,
+      "entries": 201,
       "zipCrcVerified": true
     },
     {
       "region": "alberta-islands",
       "name": "Alberta & Islands",
       "file": "Ragna-Tactics-alberta-islands.zip",
-      "bytes": 57845183,
-      "sha256": "386f65d74357e92223f577f816656b94c451d63e5f921b910315cb618c8cc0a4",
+      "bytes": 57854653,
+      "sha256": "9fe2288600d84ec821c1c48b374a703066cbcf7a72c9d33cf4b642780ec6fa2a",
       "destinations": [
         "sunken-quay",
         "sunken-ship",
@@ -103,15 +103,15 @@
         "tur_dun02",
         "tur_dun03"
       ],
-      "entries": 177,
+      "entries": 184,
       "zipCrcVerified": true
     },
     {
       "region": "morroc",
       "name": "Morroc & Sograt",
       "file": "Ragna-Tactics-morroc.zip",
-      "bytes": 83471688,
-      "sha256": "219dd15182632eb009735b02a83c619a725547e666e698402eed5db09811e9a1",
+      "bytes": 83481132,
+      "sha256": "fb5817fe9ac0bec8ccaab4754fa347ec9c661682ed3fd1b9c578cb1b72212971",
       "destinations": [
         "morroc",
         "morroc-mesa",
@@ -128,15 +128,15 @@
         "moc_fild17",
         "moc_fild18"
       ],
-      "entries": 205,
+      "entries": 212,
       "zipCrcVerified": true
     },
     {
       "region": "ant-hell-pyramid",
       "name": "Ant Hell & Pyramids",
       "file": "Ragna-Tactics-ant-hell-pyramid.zip",
-      "bytes": 41716834,
-      "sha256": "d0fcd669cdd22d68dbc7839abb6ff4c796d7a2a532a5e8341854b122efb5bd1e",
+      "bytes": 41728965,
+      "sha256": "5d90350d8fd5b9cd831fbef615af0e69355539b3594d675a74625fa5366354fe",
       "destinations": [
         "ant-hell",
         "ant-hell-2f",
@@ -158,15 +158,15 @@
         "moc_pryd03",
         "moc_pryd04"
       ],
-      "entries": 276,
+      "entries": 284,
       "zipCrcVerified": true
     },
     {
       "region": "geffen-aldebaran",
       "name": "Geffen & Orc Valley",
       "file": "Ragna-Tactics-geffen-aldebaran.zip",
-      "bytes": 74512326,
-      "sha256": "4454ade28741240cfede6862fe6ae38cdde1986be296f4cb81afcdbe1213d615",
+      "bytes": 74523838,
+      "sha256": "96f3d91668654dbb587442e76b38c7ab23ca7d98c6bd84c1dff609430411b5f5",
       "destinations": [
         "geffen-cellar",
         "geffen-dungeon",
@@ -188,15 +188,15 @@
         "orcsdun01",
         "orcsdun02"
       ],
-      "entries": 252,
+      "entries": 259,
       "zipCrcVerified": true
     },
     {
       "region": "aldebaran-glast",
       "name": "Al De Baran & Glast Heim",
       "file": "Ragna-Tactics-aldebaran-glast.zip",
-      "bytes": 116751380,
-      "sha256": "486467280e8f88fe55b0bcb37c8e370e2dcbc8d9bd7f304e47d5fe098b78d668",
+      "bytes": 116760261,
+      "sha256": "0e31831288525daee1516567c1878a5ddc84087f97463b9a0e8cd9b6e8f218e6",
       "destinations": [
         "clock-belfry",
         "clock-tower",
@@ -213,15 +213,15 @@
         "gl_knt02",
         "gl_prison"
       ],
-      "entries": 195,
+      "entries": 201,
       "zipCrcVerified": true
     },
     {
       "region": "juno-hugel",
       "name": "Juno & Hugel",
       "file": "Ragna-Tactics-juno-hugel.zip",
-      "bytes": 113014637,
-      "sha256": "21854b96359b879e755fc1c5c89138d99007b483de3d458f1d35c2b84c3fe126",
+      "bytes": 113028783,
+      "sha256": "fd46d5aa5cb94720472814a117aac88ad90858837a082cb79e60ea237398c9eb",
       "destinations": [
         "juno-gorge",
         "juno-field",
@@ -250,15 +250,15 @@
         "yuno_fild03",
         "yuno_fild06"
       ],
-      "entries": 357,
+      "entries": 365,
       "zipCrcVerified": true
     },
     {
       "region": "rachel-lighthalzen",
       "name": "Rachel & Lighthalzen",
       "file": "Ragna-Tactics-rachel-lighthalzen.zip",
-      "bytes": 145593991,
-      "sha256": "ae0d2f32a20c3a4d892df93659c54a2d649c664c1f5f98afeec7bd2f74425fa6",
+      "bytes": 145608160,
+      "sha256": "d694f404214582bbc6d7351f959cefdcad836c0e2d6f4c3eca5552f45a4e35e0",
       "destinations": [
         "audhumbla-tundra",
         "ice-dungeon",
@@ -284,7 +284,7 @@
         "ra_san03",
         "ra_san05"
       ],
-      "entries": 268,
+      "entries": 276,
       "zipCrcVerified": true
     }
   ]

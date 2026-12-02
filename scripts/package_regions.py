@@ -13,6 +13,8 @@ def package(region):
     for source in region['sources']:paths.extend(p for p in (ROOT/'source-assets'/source).rglob('*') if p.is_file())
     paths.extend(ROOT/'briefs'/(id+'.md') for id in region['destinations'])
     paths.append(ROOT/'regions'/(region['id']+'.json'))
+    paths.extend([ROOT/'AGENTS.md',ROOT/'docs/NAVIGATION-POLICY.md',ROOT/'docs/SCALE-AND-VISIBILITY.md',ROOT/'docs/AGENT-HANDOFF.md'])
+    paths.extend(ROOT/'tasks'/(t['id']+'.md') for t in json.loads((ROOT/'catalog/tasks.json').read_bytes()) if t['region']==region['id'])
     paths.extend(ROOT/'viewer/previews'/(source+'.webp') for source in region['sources'])
     with zipfile.ZipFile(output,'w',zipfile.ZIP_DEFLATED,compresslevel=6) as z:
         for path in sorted(paths):z.write(path,path.relative_to(ROOT).as_posix())
